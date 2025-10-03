@@ -1,5 +1,5 @@
 {
-  "name": "sakal-dedektoru",
+  "name": "beard-detector",
   "version": "1.0.0",
   "description": "Beard detection web app using face-api.js",
   "main": "index.html",

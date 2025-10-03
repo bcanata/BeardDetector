@@ -1,4 +1,4 @@
-# Sakal Dedektörü (Beard Detector) 🧔
+# Beard Detector 🧔
 
 A real-time beard detection web application powered by face-api.js and computer vision. Detects faces and analyzes whether individuals have beards using facial landmark detection and pixel analysis.
 
@@ -43,8 +43,8 @@ Node.js and npm installed
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/SakalDedektoru.git
-cd SakalDedektoru
+git clone https://github.com/yourusername/BeardDetector.git
+cd BeardDetector
 ```
 
 2. Install dependencies:
@@ -92,7 +92,7 @@ Located in `app.js:32-92`, the algorithm:
 ### File Structure
 
 ```
-SakalDedektoru/
+BeardDetector/
 ├── index.html          # Main HTML structure
 ├── app.js             # Core application logic
 ├── style.css          # Styling
